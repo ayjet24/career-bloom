@@ -26,7 +26,7 @@ resetPasswordButton.addEventListener("click", async function () {
         console.error(error);
 
         if (error.code === "auth/user-not-found") {
-            alert("No account was found with this email address.");
+            alert("If an account exists with this email address, a password reset email has been sent.");
         } 
         else if (error.code === "auth/invalid-email") {
             alert("Please enter a valid email address.");
