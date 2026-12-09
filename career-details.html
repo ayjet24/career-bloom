@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Career Details</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+        back button
+    ========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+
+            ← Back to Dashboard
+
+        </a>
+
+    </header>
+
+    <!-- ==========================
+         page title
+    ========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            <span id="careerTitle"></span>
+
+        </h1>
+
+        <p>
+
+            Everything you need to know about this career.
+
+        </p>
+
+    </section>
+
+    <!-- ==========================
+         career overview
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-brain"></i>
+
+            Career Overview
+
+        </h2>
+
+        <p id="careerDescription"></p>
+
+    </section>
+
+    <!-- ==========================
+         salary
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-pound-sign"></i>
+
+            Average Salary
+
+        </h2>
+
+        <p id="careerSalary"></p>
+
+    </section>
+
+    <!-- ==========================
+         education
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            Education Required
+
+        </h2>
+
+        <p id="careerEducation"></p>
+
+    </section>
+
+    <!-- ==========================
+         responsibilities
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-list-check"></i>
+
+            Key Responsibilities
+
+        </h2>
+
+        <ul class="career-list" id="careerTasks">
+
+        </ul>
+
+    </section>
+
+    <!-- ==========================
+         skills
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            Required Skills
+
+        </h2>
+
+        <ul class="career-list" id="careerSkills">
+        </ul>
+
+    </section>
+
+    <!-- ==========================
+     Career Activities
+========================== -->
+
+<section class="career-details-card">
+
+    <h2>
+
+        <i class="fa-solid fa-list-check"></i>
+
+        Career Activities
+
+    </h2>
+
+    <ul class="career-list" id="careerActivities">
+
+    </ul>
+
+</section>
+
+<!-- Quizzes and Practical Activities -->
+<section class="career-details-card" id="careerLearningSection" hidden>
+  <h2>
+    <i class="fa-solid fa-gamepad"></i>
+    Quizzes and Practical Activities
+  </h2>
+
+  <p>Test your knowledge and practise skills related to this career.</p>
+
+  <div id="careerQuizzes"></div>
+
+  <div id="careerPracticalActivity"></div>
+</section>
+
+    <!-- ==========================
+         career progression
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-arrow-trend-up"></i>
+
+            Career Progression
+
+        </h2>
+
+        <div class="career-path" id="careerRoadmap"></div>
+
+    </section>
+
+    <!-- ==========================
+        work environment
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-building"></i>
+
+            Work Environment
+
+        </h2>
+
+        <p id="careerWorkEnvironment"></p>
+
+    </section>
+
+    <!-- ==========================
+         job outlook
+    ========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            Job Outlook
+
+        </h2>
+
+        <p id="careerJobOutlook"></p>
+
+    </section>
+
+    <!-- ==========================
+        other careers
+    ========================== -->
+
+    <section class="career-section">
+
+        <h2>
+
+            Other Popular Careers
+
+        </h2>
+
+        <div class="career-container">
+
+    <div class="small-career-card">
+
+        <h3>Doctor</h3>
+
+        <a href="career-details.html?id=doctor" class="career-btn">
+
+            View Details
+
+        </a>
+
+    </div>
+
+    <div class="small-career-card">
+
+        <h3>Software Developer</h3>
+
+        <a href="career-details.html?id=software-developer" class="career-btn">
+
+            View Details
+
+        </a>
+
+    </div>
+
+    <div class="small-career-card">
+
+        <h3>Architect</h3>
+
+        <a href="career-details.html?id=architect" class="career-btn">
+
+            View Details
+
+        </a>
+
+    </div>
+
+    <div class="small-career-card">
+
+        <h3>Accountant</h3>
+
+        <a href="career-details.html?id=accountant" class="career-btn">
+
+            View Details
+
+        </a>
+
+    </div>
+
+    <div class="small-career-card">
+
+        <h3>Teacher</h3>
+
+        <a href="career-details.html?id=teacher" class="career-btn">
+
+            View Details
+
+        </a>
+
+</div>
+
+<div class="small-career-card">
+
+        <h3>Marketing Manager</h3>
+
+        <a href="career-details.html?id=marketing-manager" class="career-btn">
+
+            View Details
+
+        </a>
+
+    </section>
+
+    <!-- ==========================
+         select career button
+    ========================== -->
+
+<div class="button-container">
+
+    <button class="generate-btn" id="selectCareer">
+        Select This Career
+    </button>
+
+</div>
+
+    <script type="module" src="../js/career-details.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Skill Gap Analyser</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script
+        src="https://kit.fontawesome.com/4605235d96.js"
+        crossorigin="anonymous">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         Back button
+    =========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ==========================
+         Page title
+    =========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-bullseye"></i>
+
+            AI Skill Gap Analyser
+
+        </h1>
+
+        <p>
+
+            Compare your current skills with the skills needed for
+            your target career.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         Skill gap form
+    =========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            Analyse Your Skills
+
+        </h2>
+
+        <p>
+
+            Enter your target career and the skills you currently have.
+            CareerBloom AI will identify areas you could develop.
+
+        </p>
+
+
+        <label for="skillCareer">
+
+            Target Career
+
+        </label>
+
+        <input
+            type="text"
+            id="skillCareer"
+            placeholder="e.g. IT Support Specialist"
+        >
+
+
+        <label for="currentSkills">
+
+            Current Skills
+
+        </label>
+
+        <textarea
+            id="currentSkills"
+            placeholder="e.g. HTML, CSS, Python, SQL, IT support..."
+        ></textarea>
+
+
+        <div class="button-container">
+
+            <button
+                class="generate-btn"
+                id="analyzeSkillsButton">
+
+                Analyse Skill Gap
+
+            </button>
+
+        </div>
+
+        <p id="skillError"></p>
+
+    </section>
+
+
+    <!-- ==========================
+         AI analysis
+    =========================== -->
+
+    <section
+        class="career-details-card"
+        id="skillResponseCard"
+        style="display: none;">
+
+        <h2>
+
+            <i class="fa-solid fa-chart-simple"></i>
+
+            Skill Gap Analysis
+
+        </h2>
+
+        <div id="skillResponse"></div>
+
+    </section>
+
+
+    <script src="../js/ai-skill-gap-analyser.js"></script>
+
+</body>
+
+</html>

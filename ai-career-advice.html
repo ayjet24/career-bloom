@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - AI Career Advice</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <section class="page-title">
+
+        <h1>
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            AI Career Advice
+        </h1>
+
+        <p>
+            Ask CareerBloom AI for personalised advice about careers, skills, education and career development.
+        </p>
+
+    </section>
+
+
+    <section class="career-details-card">
+
+        <h2>
+            <i class="fa-solid fa-robot"></i>
+            Ask CareerBloom AI
+        </h2>
+
+        <p>
+            Enter a career-related question below and our AI will provide guidance based on your question.
+        </p>
+
+        <textarea
+            id="careerQuestion"
+            placeholder="For example: What skills do I need to become an IT Support Specialist?"
+        ></textarea>
+
+        <div class="button-container">
+
+            <button class="generate-btn" id="getAdviceButton">
+                Get AI Advice
+            </button>
+
+        </div>
+
+        <p id="errorMessage"></p>
+
+    </section>
+
+
+    <section class="career-details-card" id="aiResponseCard" style="display: none;">
+
+        <h2>
+            <i class="fa-solid fa-lightbulb"></i>
+            AI Career Advice
+        </h2>
+
+        <div id="aiResponse"></div>
+
+    </section>
+
+
+    <script src="../js/ai-career-advice.js"></script>
+
+</body>
+
+</html>

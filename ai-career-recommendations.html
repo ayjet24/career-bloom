@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - AI Career Recommendations</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         Back Button
+    ========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ==========================
+         Page Title
+    ========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-brain"></i>
+
+            AI Career Recommendations
+
+        </h1>
+
+        <p>
+            View careers matched to your questionnaire answers.
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         Top Career Match
+    ========================== -->
+
+    <section class="career-card">
+
+    <h2>Top Career Match</h2>
+
+    <h3 id="topCareerTitle"></h3>
+
+    <p>
+
+        <i class="fa-solid fa-star"></i>
+
+        <strong>Match Score:</strong>
+        <span id="topCareerMatch"></span>%
+
+    </p>
+
+    <p>
+
+        <i class="fa-solid fa-pound-sign"></i>
+
+        <strong>Salary:</strong>
+        <span id="topCareerSalary"></span>
+
+    </p>
+
+    <p>
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <strong>Education:</strong>
+        <span id="topCareerEducation"></span>
+
+    </p>
+
+    <p>
+
+        Based on your questionnaire responses, this career is currently your strongest match.
+
+    </p>
+
+    <button
+        class="career-btn"
+        id="selectCareerButton">
+
+        View Career Details
+
+    </button>
+
+</section>
+
+
+    <!-- ==========================
+         Other Recommended Careers
+    ========================== -->
+
+    <section class="career-section">
+
+        <h2>
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            Other Recommended Careers
+
+        </h2>
+
+        <div
+            class="career-container"
+            id="careerContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         Information
+    ========================== -->
+
+    <section class="career-card">
+
+        <h2>
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            About Your Recommendations
+
+        </h2>
+
+        <p>
+
+            These careers have been recommended based on your questionnaire responses, including your interests, skills, goals and preferences.
+
+        </p>
+
+        <p>
+
+            Select a career above to view its details, skills, qualifications, salary information and career roadmap.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         AI Summary
+    ========================== -->
+
+    <section class="career-card">
+
+        <h2>
+
+            <i class="fa-solid fa-brain"></i>
+
+            AI Summary
+
+        </h2>
+
+        <p>
+
+            This career is currently your strongest match based on your questionnaire responses. Other careers have also been recommended based on your answers.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         JavaScript
+    ========================== -->
+
+    <script
+        type="module"
+        src="../js/career-recommendations.js">
+    </script>
+
+</body>
+
+</html>

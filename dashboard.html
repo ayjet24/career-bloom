@@ -1,0 +1,273 @@
+<!-- ===============================
+         Sidebar
+    ================================ -->
+    
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Dashboard</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ==========================
+         Sidebar
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <img src="../images/logo.png" alt="CareerBloom AI Logo" class="sidebar-logo">
+
+        <a href="dashboard.html" class="active">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </a>
+
+        <a href="my-profile.html">
+            <i class="fa-regular fa-user"></i>
+            My Profile
+        </a>
+
+        <a href="career-questionnaire.html">
+            <i class="fa-regular fa-clipboard"></i>
+            Career Questionnaire
+        </a>
+
+        <a href="ai-career-recommendations.html">
+            <i class="fa-solid fa-briefcase"></i>
+            AI Career Recommendations
+        </a>
+
+        <a href="#" id="careerDetailsLink">
+            <i class="fa-regular fa-folder"></i>
+            Career Details
+        </a>
+
+        <a href="chatbot.html">
+            <i class="fa-solid fa-robot"></i>
+            AI Career Chatbot
+        </a>
+
+        <a href="ai-career-advice.html">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            AI Career Advice
+        </a>
+
+        <a href="ai-interview-preparation.html">
+            <i class="fa-solid fa-microphone"></i>
+            AI Interview Preparation
+        </a>
+
+        <a href="ai-cv-reviewer.html">
+            <i class="fa-solid fa-file-lines"></i>
+            AI CV Reviewer
+        </a>
+
+        <a href="ai-job-description-analyser.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            AI Job Description Analyser
+        </a>
+
+        <a href="ai-skill-gap-analyser.html">
+            <i class="fa-solid fa-bullseye"></i>
+            AI Skill Gap Analyser
+        </a>    
+
+        <a href="career-roadmap.html">
+            <i class="fa-solid fa-road"></i>
+            Career Roadmap
+        </a>
+
+        <a href="progress-tracker.html">
+            <i class="fa-solid fa-chart-line"></i>
+            Progress Tracker
+        </a>
+
+        <a href="search-careers.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search Careers
+        </a>
+
+        <hr>
+
+        <p class="sidebar-title">Settings</p>
+
+        <a href="edit-profile.html">
+            <i class="fa-regular fa-user"></i>
+            Edit Profile
+        </a>
+
+        <a href="change-password.html">
+            <i class="fa-solid fa-lock"></i>
+            Change Password
+        </a>
+
+        <a href="privacy.html">
+            <i class="fa-solid fa-shield-halved"></i>
+            Privacy
+        </a>
+
+        <a href="#" class="logout-link" id="logoutButton">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+
+    </aside>
+
+    <!-- ==========================
+     main content
+========================== -->
+
+<div class="main-content">
+
+
+    <!-- ==========================
+     welcome section
+========================== -->
+
+<section class="welcome-section">
+    <div class="welcome-title">
+        <h1 id="welcomeMessage">Welcome to CareerBloom 👋</h1>
+
+        <div class="xp-display">
+            <i class="fa-solid fa-star"></i>
+            <span id="xpPoints">0 XP</span>
+        </div>
+    </div>
+
+    <p>
+        Here’s your latest career progress.
+    </p>
+</section>
+
+
+<div class="top-dashboard">
+
+    <!-- ==========================
+     statistics cards
+========================== -->
+
+<section class="stats-container">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-bullseye dashboard1-icon"></i>
+        <h3>Career Match</h3>
+        <p id="careerMatch">0%</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-clipboard-check dashboard2-icon"></i>
+        <h3>Questionnaire</h3>
+        <p id="questionnaireStatus">Not Completed</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-chart-line dashboard3-icon"></i>
+        <h3>Overall Progress</h3>
+        <p id="overallProgress">0%</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-road dashboard4-icon"></i>
+        <h3>My Tasks</h3>
+        <p id="roadmapProgress">0 / 0 Activities</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-briefcase dashboard5-icon"></i>
+        <h3>Career Library</h3>
+        <p id="recommendationCount">0 Careers</p>
+    </div>
+
+</section>
+
+<!-- ==========================
+     dashboard tools
+========================== -->
+
+<section class="dashboard-tools">
+
+    <iframe
+        src="https://chat.ragmyai.com/22b3f4c9-2617-4cc4-bc27-c138ab99158f"
+        width="300"
+        height="600"
+        frameborder="0">
+    </iframe>
+
+</section>
+
+</div>
+
+
+<!-- ==========================
+     career recommendations
+========================== -->
+
+<section class="recommendation-section">
+
+    <h2>Top Career Recommendation</h2>
+
+    <div class="recommendation-container" id="careerContainer">
+
+    </div>
+
+</section>
+
+<div class="bottom-sections">
+
+    <!-- ==========================
+         Daily Motivation
+    ========================== -->
+
+    <section class="activity-section">
+
+        <h2>Daily Motivation</h2>
+
+        <div class="activity-card motivation-card">
+
+            <i class="fa-solid fa-quote-left motivation-icon"></i>
+
+            <p id="dailyQuote">
+                Click the button for some motivation!
+            </p>
+
+            <button
+                id="generateQuote"
+                class="generate-btn">
+
+                ✨ Inspire Me
+
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+</div>
+
+
+<script type="module" src="../js/firebase.js"></script>
+<script type="module" src="../js/auth.js"></script>
+<script type="module" src="../js/logout.js"></script>
+<script type="module" src="../js/careers.js"></script>
+<script type="module" src="../js/dashboard.js"></script>
+</body>
+
+</html>

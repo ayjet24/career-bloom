@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Login</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+    <div class="page-content">
+
+    <!-- ===============================
+         logo
+    ================================ -->
+
+    <header class ="top-bar">
+
+<img src="../images/logo.png" alt="CareerBloom AI Logo" class="logo">
+    
+    <a href="index.html" class="back-button">
+    ← Go Back
+    </a>
+
+    </header>
+
+
+    <!-- ===============================
+         main authentication section
+    ================================ -->
+
+    <main class="container">
+
+
+        <!-- ===============================
+             login card
+        ================================ -->
+
+        <section class="card login-card">
+            <h2>Welcome back!</h2>
+
+            <p class="subtitle">
+                Sign in to continue your career journey
+            </p>
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+
+                <input 
+                    type="email" 
+                    id="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+
+                <label>Password</label>
+
+                <input 
+                    type="password" 
+                    id="password"
+                    placeholder="Enter your password"
+                    required 
+                >
+
+
+                <p class="forgot-password">
+                    <a href="forgot-password.html" id="forgotPassword">
+                        Forgot Password?
+                    </a>
+                </p>
+
+
+                <button type="submit">
+
+                    Sign In
+
+                </button>
+
+            </form>
+
+            <p class="login-link">
+                New to CareerBloom AI? 
+                <a href="sign-up.html">Create Account</a>
+            </p>
+
+        </section>
+        </main>
+
+</div>
+
+<script type="module" src="../js/firebase.js"></script>
+<script type="module" src="../js/login.js"></script>
+
+</body>
+
+</html>

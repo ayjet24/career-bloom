@@ -1,0 +1,17 @@
+{
+  "name": "careerbloom-backend",
+  "version": "1.0.0",
+  "description": "Backend for CareerBloom AI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@trophyso/node": "^1.25.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase-admin": "^14.4.0"
+  }
+}

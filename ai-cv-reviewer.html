@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - CV Reviewer</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script
+        src="https://kit.fontawesome.com/4605235d96.js"
+        crossorigin="anonymous">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         Back button
+    =========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ==========================
+         Page title
+    =========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-file-lines"></i>
+
+            AI CV Reviewer
+
+        </h1>
+
+        <p>
+
+            Get AI-powered feedback to improve your CV for your chosen career.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         CV review form
+    =========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            Review Your CV
+
+        </h2>
+
+        <p>
+
+            Enter the career you are applying for and paste your CV below.
+
+            CareerBloom AI will provide suggestions to help improve your CV.
+
+        </p>
+
+
+        <label for="targetCareer">
+
+            Target Career
+
+        </label>
+
+        <input
+            type="text"
+            id="targetCareer"
+            placeholder="e.g. IT Support Specialist"
+        >
+
+
+        <label for="cvText">
+
+            Paste Your CV
+
+        </label>
+
+        <textarea
+            id="cvText"
+            placeholder="Paste your CV text here..."
+        ></textarea>
+
+
+        <div class="button-container">
+
+            <button
+                class="generate-btn"
+                id="reviewCvButton">
+
+                Review My CV
+
+            </button>
+
+        </div>
+
+        <p id="cvError"></p>
+
+    </section>
+
+
+    <!-- ==========================
+         AI CV review
+    =========================== -->
+
+    <section
+        class="career-details-card"
+        id="cvResponseCard"
+        style="display: none;">
+
+        <h2>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            AI CV Review
+
+        </h2>
+
+        <div id="cvResponse"></div>
+
+    </section>
+
+
+    <script src="../js/ai-cv-reviewer.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Interview Preparation</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script
+        src="https://kit.fontawesome.com/4605235d96.js"
+        crossorigin="anonymous">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         Back button
+    =========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ==========================
+         Page title
+    =========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-microphone"></i>
+
+            AI Interview Preparation
+
+        </h1>
+
+        <p>
+
+            Practise for your next interview with AI-generated questions tailored to your chosen career.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         Interview setup
+    =========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            Prepare for Your Interview
+
+        </h2>
+
+        <p>
+
+            Enter the career you are preparing for and CareerBloom AI will generate relevant interview questions.
+
+        </p>
+
+        <input
+            type="text"
+            id="careerInput"
+            placeholder="e.g. IT Support Specialist"
+        >
+
+
+        <div class="button-container">
+
+            <button
+                class="generate-btn"
+                id="generateQuestionsButton">
+
+                Generate Interview Questions
+
+            </button>
+
+        </div>
+
+        <p id="interviewError"></p>
+
+    </section>
+
+
+    <!-- ==========================
+         AI generated questions
+    =========================== -->
+
+    <section
+        class="career-details-card"
+        id="interviewResponseCard"
+        style="display: none;">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            AI Interview Questions
+
+        </h2>
+
+        <div id="interviewResponse"></div>
+
+    </section>
+
+
+    <script src="../js/ai-interview-preparation.js"></script>
+
+</body>
+
+</html>

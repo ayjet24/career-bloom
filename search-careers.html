@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Search Careers</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+
+            ← Back to Dashboard
+
+        </a>
+
+    </header>
+
+    <section class="page-title">
+
+        <h1>Search Careers</h1>
+
+        <p>
+
+            Explore career opportunities based on your interests, skills and future goals.
+
+        </p>
+
+    </section>
+
+    <section class="info-card">
+
+        <h2>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            Search Careers
+
+        </h2>
+
+        <label>Career Name</label>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="e.g. Software Engineer">
+
+        <label>Career Category</label>
+<select id="categoryFilter">
+    <option>Any</option>
+</select>
+
+        <label>Average Salary</label>
+
+        <select id="salaryFilter">
+
+            <option>Any</option>
+
+            <option>Under £30,000</option>
+
+            <option>£30,000 - £50,000</option>
+
+            <option>£50,000 - £75,000</option>
+
+            <option>Over £75,000</option>
+
+        </select>
+
+        <label>Education Level</label>
+        <select id="educationFilter">
+            <option>Any</option>
+            <option>GCSEs</option>
+            <option>A Levels</option>
+            <option>College / Diploma</option>
+            <option>Degree</option>
+            <option>Apprenticeship</option>
+            <option>Professional Qualification</option>
+        </select>
+
+    </section>
+
+    <section class="career-section">
+
+        <h2>
+
+            <i class="fa-solid fa-fire fire-icon"></i>
+
+            Search Results
+
+        </h2>
+
+        <div class="career-container" id="careerContainer">
+
+        </div>
+
+    </section>
+
+    <section class="career-card">
+
+        <h2>
+
+            <i class="fa-solid fa-star"></i>
+
+            Featured Career
+
+        </h2>
+
+        <h3>Software Developer</h3>
+
+        <p>
+
+            Software Developers design, build and maintain software applications, websites and digital solutions to solve real-world problems.
+
+        </p>
+
+        <ul class="skills-list">
+
+            <li><i class="fa-solid fa-check"></i>Average Salary: £35,000 – £80,000</li>
+
+            <li><i class="fa-solid fa-check"></i>Excellent Career Progression</li>
+
+            <li><i class="fa-solid fa-check"></i>Strong Industry Demand</li>
+
+            <li><i class="fa-solid fa-check"></i>Wide Range of Career Opportunities</li>
+
+        </ul>
+
+    </section>
+
+    <section class="career-card">
+
+        <h2>
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            Trending Skills
+
+        </h2>
+
+        <ul class="skills-list">
+
+            <li><i class="fa-solid fa-check"></i>Communication</li>
+
+            <li><i class="fa-solid fa-check"></i>Problem Solving</li>
+
+            <li><i class="fa-solid fa-check"></i>Teamwork</li>
+
+            <li><i class="fa-solid fa-check"></i>Creativity</li>
+
+            <li><i class="fa-solid fa-check"></i>Time Management</li>
+
+            <li><i class="fa-solid fa-check"></i>Technical Skills</li>
+
+        </ul>
+
+    </section>
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            Career Statistics
+
+        </h2>
+
+        <table class="salary-table">
+
+    <tr>
+        <td>Total Careers Available</td>
+        <td id="technologyCount">0</td>
+    </tr>
+
+</table>
+
+    </section>
+
+    <script type="module" src="../js/search-careers.js"></script>
+
+</body>
+
+</html>

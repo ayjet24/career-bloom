@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Job Description Analyser</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script
+        src="https://kit.fontawesome.com/4605235d96.js"
+        crossorigin="anonymous">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         Back button
+    =========================== -->
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ==========================
+         Page title
+    =========================== -->
+
+    <section class="page-title">
+
+        <h1>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            AI Job Description Analyser
+
+        </h1>
+
+        <p>
+
+            Paste a job description and CareerBloom AI will identify
+            the key requirements, skills and responsibilities.
+
+        </p>
+
+    </section>
+
+
+    <!-- ==========================
+         Job description form
+    =========================== -->
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            Analyse a Job Description
+
+        </h2>
+
+        <p>
+
+            Paste the job description below to receive an AI-powered
+            analysis of the role.
+
+        </p>
+
+
+        <label for="jobDescription">
+
+            Job Description
+
+        </label>
+
+        <textarea
+            id="jobDescription"
+            placeholder="Paste the job description here..."
+        ></textarea>
+
+
+        <div class="button-container">
+
+            <button
+                class="generate-btn"
+                id="analyzeJobButton">
+
+                Analyse Job Description
+
+            </button>
+
+        </div>
+
+        <p id="jobError"></p>
+
+    </section>
+
+
+    <!-- ==========================
+         AI analysis
+    =========================== -->
+
+    <section
+        class="career-details-card"
+        id="jobResponseCard"
+        style="display: none;">
+
+        <h2>
+
+            <i class="fa-solid fa-chart-simple"></i>
+
+            Job Description Analysis
+
+        </h2>
+
+        <div id="jobResponse"></div>
+
+    </section>
+
+
+    <script src="../js/ai-job-description-analyser.js"></script>
+
+</body>
+
+</html>

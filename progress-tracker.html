@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerBloom AI - Progress Tracker</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="https://kit.fontawesome.com/4605235d96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <header class="profile-header">
+
+        <a href="dashboard.html" class="dashboard-back-btn">
+
+            ← Back to Dashboard
+
+        </a>
+
+    </header>
+
+    <section class="page-title">
+
+        <h1>Progress Tracker</h1>
+
+        <p>
+
+            Track your learning journey and monitor your career development.
+
+        </p>
+
+    </section>
+
+    <table class="salary-table">
+
+    <tr>
+
+        <td>Career Goal</td>
+
+        <td id="careerGoal"></td>
+
+    </tr>
+
+    <tr>
+
+        <td>Overall Completion</td>
+
+        <td id="overallProgress"></td>
+
+    </tr>
+
+    <tr>
+
+        <td>Roadmap Completed</td>
+
+        <td id="roadmapCompleted"></td>
+
+    </tr>
+
+</table>
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            Completed Milestones
+
+        </h2>
+
+        <ul class="career-list" id="completedMilestones"></ul>
+
+    </section>
+
+    <section class="career-details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-list-check"></i>
+
+            Current Goals
+
+        </h2>
+
+        <ul class="career-list" id="roadmapProgress"></ul>
+
+    </section>
+
+    <section class="career-details-card">
+
+    <h2>
+
+        <i class="fa-solid fa-trophy"></i>
+
+        Achievements
+
+    </h2>
+
+    <ul class="career-list" id="achievementsList"></ul>
+
+</section>
+
+<section class="career-details-card">
+
+    <h2>
+
+        <i class="fa-solid fa-lightbulb"></i>
+
+        Next Goal
+
+    </h2>
+
+    <p id="nextGoal"></p>
+
+</section>
+
+<script type="module" src="../js/progress-tracker.js"></script>
+
+</body>
+
+</html>
