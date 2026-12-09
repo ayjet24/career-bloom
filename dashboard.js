@@ -51,15 +51,8 @@ onAuthStateChanged(auth, async function (user) {
        const userData =
             userDoc.data();
 
-            const xpPoints =
-    document.getElementById("xpPoints");
-
-xpPoints.textContent =
-    (userData.xp || 0) + " XP";
-        
-            xpPoints.textContent =
-    (userData.xp || 0) + " XP";
-
+       xpPoints.textContent =
+    (userData.xp || 0) + " XP";     
 
         // Welcome message
 
