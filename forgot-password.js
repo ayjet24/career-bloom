@@ -12,6 +12,11 @@ forgotPasswordForm.addEventListener("submit", function (event) {
 
     const email = document.getElementById("email").value.trim();
 
+    if (!email) {
+    alert("Please enter your email address.");
+    return;
+}
+
     sendPasswordResetEmail(auth, email)
 
     .then(function () {
