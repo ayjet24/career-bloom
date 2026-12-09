@@ -158,6 +158,10 @@ function filterCareers() {
             const salaryText =
                 career.salary || "";
 
+            if (!salaryText) {
+                salaryMatches = selectedSalary === "Any";
+            }
+
             const salaryNumbers = salaryText.match(/\d[\d,]*/g);
 
             let minimumSalary = 0;
