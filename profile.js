@@ -15,6 +15,11 @@ onAuthStateChanged(auth, async function (user) {
 
         const userDoc = await getDoc(doc(db, "users", user.uid));
 
+        if (!userDoc.exists()) {
+    console.error("User profile not found.");
+    return;
+}
+
         const userData = userDoc.data();
 
         console.log(userData);
@@ -37,11 +42,14 @@ onAuthStateChanged(auth, async function (user) {
 
         document.getElementById("profileTimeAvailable").textContent = userData.timeAvailable;   
 
-        document.getElementById("profileInterests").textContent = userData.interests.join(", ");
+        document.getElementById("profileInterests").textContent =
+    (userData.interests || []).join(", ");
 
-        document.getElementById("profileSkills").textContent = userData.skills.join(", ");
+document.getElementById("profileSkills").textContent =
+    (userData.skills || []).join(", ");
 
-        document.getElementById("profileGoals").textContent = userData.goals.join(", ");
+document.getElementById("profileGoals").textContent =
+    (userData.goals || []).join(", ");
     }
 
 });
