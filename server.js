@@ -4,9 +4,15 @@ import cors from "cors";
 import dotenv from "dotenv";
 import { initializeApp, cert } from "firebase-admin/app";
 
-import serviceAccount from "./careerbloom-ai-364f4-firebase-adminsdk-fbsvc-9d38592304.json" with { type: "json" };
-
 dotenv.config();
+
+if (!process.env.FIREBASE_SERVICE_ACCOUNT) {
+    throw new Error("FIREBASE_SERVICE_ACCOUNT is missing.");
+}
+
+const serviceAccount = JSON.parse(
+    process.env.FIREBASE_SERVICE_ACCOUNT
+);
 
 initializeApp({
     credential: cert(serviceAccount)
@@ -194,6 +200,8 @@ if (trophyData.points?.xp?.total !== undefined) {
     }
 });
 
-app.listen(3000, function () {
-    console.log("CareerBloom AI backend running on http://localhost:3000");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", function () {
+    console.log(`CareerBloom AI backend running on port ${PORT}`);
 });
