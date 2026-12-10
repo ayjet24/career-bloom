@@ -121,7 +121,7 @@ try {
 const token = await user.getIdToken();
 
     const response = await fetch(
-        "http://localhost:3000/api/activity-completed",
+        "https://careerbloom-backend.onrender.com/api/activity-completed",
         {
             method: "POST",
             headers: {

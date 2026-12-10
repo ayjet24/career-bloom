@@ -53,7 +53,7 @@ async function loadCareers(user) {
     // Send user information and careers to Gemini
 
     const response =
-        await fetch("http://localhost:3000/recommend-careers", {
+        await fetch("https://careerbloom-backend.onrender.com/recommend-careers", {
 
             method: "POST",
 

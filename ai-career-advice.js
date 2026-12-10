@@ -21,7 +21,7 @@ button.addEventListener("click", async function () {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/career-advice",
+            "https://careerbloom-backend.onrender.com/api/career-advice",
             {
                 method: "POST",
 
