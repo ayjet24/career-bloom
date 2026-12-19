@@ -3422,3 +3422,6 @@ label[for="currentSkills"] {
 .career-details-card h3 {
     color: rgb(255, 76, 186);
 }
+#aiResponse {
+    color: #ffffff;
+}
